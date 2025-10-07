@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jash Mehta — Web Developer</title>
+  <link rel="icon" href="https://fav.farm/💻">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.js">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body class="bg-white dark:bg-slate-950 text-slate-800 dark:text-slate-100 overflow-x-hidden">
+  <!-- Toast Container -->
+  <div id="toasts" class="fixed top-4 right-4 z-50 space-y-2"></div>
+  
+  <!-- Preloader -->
+  <div id="preloader" class="fixed inset-0 z-50 bg-white dark:bg-slate-950 grid place-items-center">
+    <div class="preloader-content">
+      <div class="loader"></div>
+      <p class="mt-4 text-lg font-semibold">Loading...</p>
+    </div>
+  </div>
+  
+  <!-- Navigation -->
+  <nav class="sticky top-0 z-40 bg-white/80 dark:bg-slate-900/80 backdrop-blur-lg border-b border-slate-200 dark:border-slate-800 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 h-16 flex justify-between items-center">
+      <a href="#home" class="text-xl font-bold hover:scale-105 transition-transform">
+        JASH MEHTA<span class="text-blue-600 animate-pulse">⟮ ⟯</span>
+      </a>
+      <div class="hidden md:flex items-center space-x-8">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#blog" class="nav-link">Blog</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <button id="theme-toggle" class="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+          <span id="theme-icon">🌙</span>
+        </button>
+      </div>
+      <button id="mobile-menu-btn" class="md:hidden p-2 text-2xl">☰</button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden pb-4 px-4 space-y-2 bg-white/95 dark:bg-slate-900/95 backdrop-blur-lg">
+      <a href="#about" class="block nav-link">About</a>
+      <a href="#projects" class="block nav-link">Projects</a>
+      <a href="#services" class="block nav-link">Services</a>
+      <a href="#blog" class="block nav-link">Blog</a>
+      <a href="#testimonials" class="block nav-link">Testimonials</a>
+      <a href="#contact" class="block nav-link">Contact</a>
+    </div>
+  </nav>
+  
+  <!-- Hero Section -->
+  <section id="home" class="min-h-screen flex items-center relative overflow-hidden">
+    <div id="particles" class="absolute inset-0"></div>
+    <div class="floating-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 py-20 relative z-10">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div data-aos="fade-up" class="hero-content">
+          <p class="text-sm font-semibold text-blue-600 uppercase mb-4 tracking-wider animate-bounce">Web Developer</p>
+          <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+            Hi, I'm <span class="text-blue-600 animate-glow">Jash Mehta</span>
+          </h1>
+          <p id="typed-text" class="text-2xl text-slate-600 dark:text-slate-300 mb-8 min-h-[2rem]"></p>
+          <p class="text-lg text-slate-600 dark:text-slate-400 mb-8">I specialize in developing advanced, modern web applications with high-tech features, smooth animations, and user-focused design. Let’s create something remarkable together.</p>
+          
+          <div class="flex flex-wrap gap-4 mb-12">
+            <a href="#contact" class="btn btn-primary hover:animate-pulse">Hire Me</a>
+            <a href="#projects" class="btn btn-secondary">View Work</a>
+            <a href="#blog" class="btn btn-outline">Read Blog</a>
+          </div>
+          
+          <div class="grid grid-cols-3 gap-6">
+            <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
+              <div class="text-3xl font-bold" data-counter data-target="48">0</div>
+              <div class="text-sm text-slate-500">Projects</div>
+            </div>
+            <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
+              <div class="text-3xl font-bold" data-counter data-target="32">0</div>
+              <div class="text-sm text-slate-500">Clients</div>
+            </div>
+            <div class="stat-card" data-aos="zoom-in" data-aos-delay="300">
+              <div class="text-3xl font-bold" data-counter data-target="3500">0</div>
+              <div class="text-sm text-slate-500">Hours</div>
+            </div>
+          </div>
+        </div>
+        
+        <div data-aos="fade-left" class="hero-visual">
+          <div class="relative">
+            <div class="video-container">
+              <video autoplay muted loop playsinline class="w-full rounded-2xl shadow-2xl" poster="C:\Users\JASH\Downloads\Untitled ‑ Made with FlexClip.mp4">
+                <source src="C:\Users\JASH\Downloads\output_free.mp4">
+              </video>
+            </div>
+            <div class="floating-elements">
+              <div class="floating-icon">💻</div>
+              <div class="floating-icon">🚀</div>
+              <div class="floating-icon">⚡</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-slate-50 dark:bg-slate-900 relative">
+    <div class="absolute inset-0 bg-gradient-to-r from-blue-50 to-purple-50 dark:from-slate-800 dark:to-slate-900 opacity-50"></div>
+    <div class="max-w-7xl mx-auto px-4 relative z-10">
+      <h2 class="text-4xl font-bold mb-4 text-center" data-aos="fade-up">About Me</h2>
+      <p class="text-lg text-slate-600 dark:text-slate-400 mb-12 text-center" data-aos="fade-up" data-aos-delay="100">I build websites that don’t just look good—they perform. From sleek animations to responsive design and dark/light themes, I bring creativity and code together to deliver digital experiences that stand out.</p>
+      
+      <div class="grid md:grid-cols-2 gap-12">
+        <div data-aos="fade-right" class="space-y-6">
+          <div class="skill-item">
+            <div class="flex justify-between mb-2">
+              <span class="font-semibold">HTML</span>
+              <span>95%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="95%"></div>
+            </div>
+          </div>
+          
+          <div class="skill-item">
+            <div class="flex justify-between mb-2">
+              <span class="font-semibold">JAVASCRIPT</span>
+              <span>92%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="92%"></div>
+            </div>
+          </div>
+          
+          <div class="skill-item">
+            <div class="flex justify-between mb-2">
+              <span class="font-semibold">PHP</span>
+              <span>85%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="90%"></div>
+            </div>
+          </div>
+          
+          <div class="skill-item">
+            <div class="flex justify-between mb-2">
+              <span class="font-semibold">CSS</span>
+              <span>95%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="88%"></div>
+            </div>
+          </div>
+        </div>
+        
+        <div data-aos="fade-left" class="grid grid-cols-2 gap-4">
+          <div class="card hover:animate-bounce">🏆 FRONTENT CERTIFIED</div>
+          <div class="card hover:animate-bounce">🎯 Analytics Pro</div>
+          <div class="card hover:animate-bounce">⚡ Performance</div>
+          <div class="card hover:animate-bounce">🎨 UI/UX Design</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Projects Section -->
+  <section id="projects" class="py-20 relative">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-4xl font-bold mb-4 text-center" data-aos="fade-up">Featured Projects</h2>
+      <p class="text-lg text-slate-600 dark:text-slate-400 mb-8 text-center" data-aos="fade-up" data-aos-delay="100">Explore my latest work and creative solutions</p>
+      
+      <div class="flex flex-wrap justify-center gap-3 mb-8" data-aos="fade-up" data-aos-delay="200">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="web">Web Apps</button>
+        <button class="chip" data-filter="mobile">Mobile</button>
+        <button class="chip" data-filter="fullstack">Fullstack</button>
+        <button class="chip" data-filter="design">Design</button>
+      </div>
+      
+      <div id="projects-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+    </div>
+  </section>
+  
+  <!-- Services Section -->
+  <section id="services" class="py-20 bg-slate-50 dark:bg-slate-900 relative">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-4xl font-bold mb-4 text-center" data-aos="fade-up">Services</h2>
+      <p class="text-lg text-slate-600 dark:text-slate-400 mb-12 text-center" data-aos="fade-up" data-aos-delay="100">What I can do for you</p>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="service-card" data-aos="flip-up">
+          <div class="text-4xl mb-4 animate-bounce">💻</div>
+          <h3 class="text-xl font-bold mb-2">Web Development</h3>
+          <p class="text-slate-600 dark:text-slate-400">Modern responsive websites with cutting-edge technologies</p>
+        </div>
+        
+        <div class="service-card" data-aos="flip-up" data-aos-delay="100">
+          <div class="text-4xl mb-4 animate-bounce">📱</div>
+          <h3 class="text-xl font-bold mb-2">Mobile Apps</h3>
+          <p class="text-slate-600 dark:text-slate-400">Cross-platform mobile applications for iOS and Android</p>
+        </div>
+        
+        <div class="service-card" data-aos="flip-up" data-aos-delay="200">
+          <div class="text-4xl mb-4 animate-bounce">🎨</div>
+          <h3 class="text-xl font-bold mb-2">UI/UX Design</h3>
+          <p class="text-slate-600 dark:text-slate-400">Beautiful and intuitive user interfaces and experiences</p>
+        </div>
+        
+        <div class="service-card" data-aos="flip-up" data-aos-delay="300">
+          <div class="text-4xl mb-4 animate-bounce">⚙️</div>
+          <h3 class="text-xl font-bold mb-2">API Development</h3>
+          <p class="text-slate-600 dark:text-slate-400">RESTful and GraphQL APIs for your applications</p>
+        </div>
+        
+        <div class="service-card" data-aos="flip-up" data-aos-delay="400">
+          <div class="text-4xl mb-4 animate-bounce">📊</div>
+          <h3 class="text-xl font-bold mb-2">Analytics</h3>
+          <p class="text-slate-600 dark:text-slate-400">Data-driven insights and performance tracking</p>
+        </div>
+        
+        <div class="service-card" data-aos="flip-up" data-aos-delay="500">
+          <div class="text-4xl mb-4 animate-bounce">🚀</div>
+          <h3 class="text-xl font-bold mb-2">Consulting</h3>
+          <p class="text-slate-600 dark:text-slate-400">Technical guidance and architecture planning</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Blog Section -->
+  <section id="blog" class="py-20 relative">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-4xl font-bold mb-4 text-center" data-aos="fade-up">Latest Blog Posts</h2>
+      <p class="text-lg text-slate-600 dark:text-slate-400 mb-8 text-center" data-aos="fade-up" data-aos-delay="100">Insights, tutorials, and tech discussions</p>
+      
+      <div class="flex flex-wrap justify-center gap-3 mb-8" data-aos="fade-up" data-aos-delay="200">
+        <button class="chip active" data-blog-filter="all">All</button>
+        <button class="chip" data-blog-filter="tech">Tech</button>
+        <button class="chip" data-blog-filter="tutorials">Tutorials</button>
+        <button class="chip" data-blog-filter="insights">Insights</button>
+      </div>
+      
+      <div id="blog-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+    </div>
+  </section>
+  
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="py-20 bg-slate-50 dark:bg-slate-900 relative">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-4xl font-bold mb-12 text-center" data-aos="fade-up">What Clients Say</h2>
+      
+      <div class="relative">
+        <div id="testimonials-slider" class="flex overflow-hidden"></div>
+        <button id="prev-testimonial" class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 btn btn-primary rounded-full w-12 h-12">‹</button>
+        <button id="next-testimonial" class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 btn btn-primary rounded-full w-12 h-12">›</button>
+      </div>
+    </div>
+	
+  </section>
+  
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 relative">
+    <div class="max-w-3xl mx-auto px-4">
+      <h2 class="text-4xl font-bold mb-4 text-center" data-aos="fade-up">Get In Touch</h2>
+      <p class="text-lg text-slate-600 dark:text-slate-400 mb-12 text-center" data-aos="fade-up" data-aos-delay="100">Let's work together on your next project</p>
+      
+      <form id="contact-form" class="space-y-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="grid md:grid-cols-2 gap-6">
+          <div>
+            <label class="block text-sm font-medium mb-2">Name</label>
+            <input type="text" id="name" class="form-input" placeholder="Your Name" required>
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-2">Email</label>
+            <input type="email" id="email" class="form-input" placeholder="Your Email" required>
+          </div>
+        </div>
+        
+        <div>
+          <label class="block text-sm font-medium mb-2">Phone</label>
+          <input type="tel" id="phone" class="form-input" placeholder="Your Phone (Optional)">
+        </div>
+        
+        <div>
+          <label class="block text-sm font-medium mb-2">Message</label>
+          <textarea id="message" rows="4" class="form-input" placeholder="Tell me about your project..." required></textarea>
+        </div>
+        
+        <div class="flex flex-wrap gap-4 justify-center">
+          <button type="submit" class="btn btn-primary hover:animate-pulse">Send Message</button>
+          <a href="mailto:mjash204@gmail.com.com" class="btn btn-secondary">Email Direct</a>
+          <a href="https://wa.me/919326626782" target="_blank" class="btn btn-outline">WhatsApp</a>
+        </div>
+      </form>
+    </div>
+  </section>
+  
+  <!-- Footer -->
+  <footer class="py-8 border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-slate-600 dark:text-slate-400">© <span id="year"></span> Jash Mehta. All rights reserved.</p>
+        <div class="flex gap-6">
+          <a href="#" id="copy-email" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 transition-colors">Copy Email</a>
+          <a href="#" id="download-resume" class="text-slate-600 dark:text-slate-400 hover:text-blue-600 transition-colors">Download Resume</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- Back to Top -->
+  <button id="back-to-top" class="fixed bottom-8 right-8 bg-blue-600 text-white p-3 rounded-full shadow-lg hidden hover:bg-blue-700 transition-all duration-300 hover:scale-110">↑</button>
+  
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
